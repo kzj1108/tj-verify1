@@ -1,0 +1,19 @@
+{
+  "name": "tj-social-insurance-verify",
+  "version": "1.0.0",
+  "description": "天津市社会保险证明在线验证平台",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "pack": "node scripts/make-zip.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "svg-captcha": "^1.4.0"
+  }
+}

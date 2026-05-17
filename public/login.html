@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>登录 - 天津市社会保险证明在线验证平台</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="page-login">
+  <header class="site-header">
+    <h1>天津市社会保险证明在线验证平台</h1>
+    <p class="site-subtitle">合作单位 HR 登录入口</p>
+  </header>
+
+  <main class="container">
+    <form id="loginForm" class="login-form" novalidate>
+      <div class="form-group">
+        <label for="username">账号</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          placeholder="请输入分配的登录账号"
+          autocomplete="username"
+          maxlength="32"
+          required
+        />
+      </div>
+      <div class="form-group">
+        <label for="password">密码</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          placeholder="请输入登录密码"
+          autocomplete="current-password"
+          maxlength="64"
+          required
+        />
+      </div>
+      <p id="loginError" class="error-msg" role="alert" hidden></p>
+      <button type="submit" class="btn-submit" id="btnLogin">登录</button>
+    </form>
+    <p class="login-hint">本系统仅限授权 HR 使用，请向管理员索取账号与密码。</p>
+  </main>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>

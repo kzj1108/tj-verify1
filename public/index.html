@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>天津市社会保险证明在线验证平台</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="page-verify">
+  <header class="site-header">
+    <h1>天津市社会保险证明在线验证平台</h1>
+  </header>
+
+  <main class="container">
+    <button type="button" class="btn-accessibility" id="btnAccessibility">无障碍工具</button>
+
+    <div class="cert-preview">
+      <img
+        src="/images/cert-official.png"
+        alt="天津市社会保险个人参保证明"
+        class="cert-official-img"
+      />
+    </div>
+
+    <form id="verifyForm" class="verify-form" novalidate>
+      <div class="form-group">
+        <input
+          type="text"
+          id="verifyCode"
+          name="verifyCode"
+          placeholder="请输入您的校验码"
+          autocomplete="off"
+          maxlength="64"
+        />
+      </div>
+      <div class="form-group">
+        <input
+          type="text"
+          id="idNumber"
+          name="idNumber"
+          placeholder="请输入您的证件号码"
+          autocomplete="off"
+          maxlength="32"
+        />
+      </div>
+      <div class="form-group captcha-row">
+        <input
+          type="text"
+          id="captcha"
+          name="captcha"
+          placeholder="请输入图形验证码"
+          autocomplete="off"
+          maxlength="6"
+        />
+        <button type="button" class="captcha-img-btn" id="captchaBtn" title="点击刷新验证码" aria-label="点击刷新验证码">
+          <img id="captchaImg" src="/api/captcha" alt="图形验证码" />
+        </button>
+      </div>
+      <p id="errorMsg" class="error-msg" role="alert" hidden></p>
+      <button type="submit" class="btn-submit" id="btnSubmit">查询</button>
+    </form>
+  </main>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

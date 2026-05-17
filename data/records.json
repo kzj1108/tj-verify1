@@ -1,0 +1,43 @@
+[
+  {
+    "verifyCode": "M230519863020260517122118",
+    "idNumber": "371122199108227215",
+    "name": "张三",
+    "socialNumber": "120123456789012345",
+    "printDate": "2026年05月17日",
+    "insurances": [
+      { "type": "基本养老保险", "period": "2015年01月至2026年05月", "months": 137 },
+      { "type": "失业保险", "period": "2015年01月至2026年05月", "months": 137 },
+      { "type": "工伤保险", "period": "2015年01月至2026年05月", "months": 137 }
+    ],
+    "contributions": [
+      {
+        "startEnd": "2024年01月至2024年12月",
+        "pensionBase": "8000",
+        "pensionPersonal": "640",
+        "unemploymentBase": "8000",
+        "unemploymentPersonal": "40",
+        "paymentType": "正常应缴",
+        "employer": "天津某某科技有限公司"
+      },
+      {
+        "startEnd": "2025年01月至2025年12月",
+        "pensionBase": "8500",
+        "pensionPersonal": "680",
+        "unemploymentBase": "8500",
+        "unemploymentPersonal": "42.5",
+        "paymentType": "正常应缴",
+        "employer": "天津某某科技有限公司"
+      },
+      {
+        "startEnd": "2026年01月至2026年05月",
+        "pensionBase": "9000",
+        "pensionPersonal": "720",
+        "unemploymentBase": "9000",
+        "unemploymentPersonal": "45",
+        "paymentType": "正常应缴",
+        "employer": "天津某某科技有限公司"
+      }
+    ]
+  }
+]

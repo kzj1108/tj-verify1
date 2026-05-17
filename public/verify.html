@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>天津市社会保险证明在线验证平台</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="page-verify">
+  <header class="site-header site-header-row">
+    <h1>天津市社会保险证明在线验证平台</h1>
+    <div class="user-bar">
+      <span id="userLabel"></span>
+      <button type="button" class="btn-logout" id="btnLogout">退出</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <button type="button" class="btn-accessibility" id="btnAccessibility">无障碍工具</button>
+
+    <div class="cert-preview" aria-hidden="true">
+      <div class="cert-mock">
+        <div class="cert-mock-title">天津市社会保险个人权益记录单</div>
+        <div class="cert-mock-seal">电子印章</div>
+        <table class="cert-mock-table">
+          <tr><th>姓名</th><th>险种</th><th>起止年月</th></tr>
+          <tr><td>***</td><td>养老/失业/工伤</td><td>****</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <form id="verifyForm" class="verify-form" novalidate>
+      <div class="form-group">
+        <input
+          type="text"
+          id="verifyCode"
+          name="verifyCode"
+          placeholder="请输入证明上的校验码"
+          autocomplete="off"
+          maxlength="64"
+        />
+      </div>
+      <div class="form-group">
+        <input
+          type="text"
+          id="idNumber"
+          name="idNumber"
+          placeholder="请输入证件号码"
+          autocomplete="off"
+          maxlength="32"
+        />
+      </div>
+      <div class="form-group captcha-row">
+        <input
+          type="text"
+          id="captcha"
+          name="captcha"
+          placeholder="验证码"
+          autocomplete="off"
+          maxlength="6"
+        />
+        <img
+          id="captchaImg"
+          src="/api/captcha"
+          alt="验证码，点击刷新"
+          title="点击刷新验证码"
+        />
+      </div>
+      <p id="errorMsg" class="error-msg" role="alert" hidden></p>
+      <button type="submit" class="btn-submit" id="btnSubmit">查询</button>
+    </form>
+  </main>
+
+  <script src="/js/auth-guard.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

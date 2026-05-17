@@ -1,0 +1,544 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --orange: #e86b1a;
+  --orange-dark: #d45a10;
+  --border: #dcdcdc;
+  --bg: #f7f7f7;
+  --text: #333;
+  --toolbar-bg: #323639;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
+    "Helvetica Neue", sans-serif;
+  color: var(--text);
+  background: #fff;
+}
+
+/* ========== 验证首页 ========== */
+.page-verify {
+  background: #fff;
+}
+
+.site-header {
+  padding: 1.25rem 1rem 0.75rem;
+  text-align: center;
+}
+
+.site-header h1 {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--orange);
+  line-height: 1.4;
+}
+
+.site-subtitle {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 0.35rem;
+}
+
+.site-header-row {
+  position: relative;
+  padding-bottom: 0.5rem;
+}
+
+.user-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.btn-logout {
+  padding: 0.25rem 0.65rem;
+  font-size: 0.8rem;
+  border: 1px solid var(--border);
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  color: #666;
+}
+
+.btn-logout:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+
+/* ========== 登录页 ========== */
+.page-login .login-form {
+  margin-top: 1.5rem;
+}
+
+.login-form .form-group label {
+  display: block;
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 0.35rem;
+}
+
+.login-hint {
+  margin-top: 1.25rem;
+  font-size: 0.8rem;
+  color: #999;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.site-footer-note {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  color: #aaa;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.site-footer-note a {
+  color: #888;
+  word-break: break-all;
+}
+
+.container {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 0 0.75rem 2rem;
+}
+
+.btn-accessibility {
+  display: block;
+  width: 100%;
+  margin: 0.75rem 0 1rem;
+  padding: 0.65rem;
+  font-size: 0.95rem;
+  color: #666;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cert-preview {
+  margin: 0 auto 1rem;
+  max-width: 100%;
+  text-align: center;
+}
+
+.cert-official-img {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #ccc;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  background: #fff;
+}
+
+.cert-official {
+  position: relative;
+  min-width: 340px;
+  background: #fff;
+  border: 1px solid #333;
+  padding: 8px 6px 6px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  font-size: 9px;
+  line-height: 1.35;
+  color: #000;
+}
+
+.cert-official-head {
+  position: relative;
+  text-align: center;
+  margin-bottom: 6px;
+  min-height: 36px;
+}
+
+.cert-official-title {
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0;
+  padding: 4px 48px 0;
+  line-height: 1.3;
+}
+
+.cert-seal {
+  position: absolute;
+  left: 50%;
+  top: 2px;
+  transform: translateX(-50%);
+  width: 52px;
+  height: 52px;
+  border: 2px solid #c41e3a;
+  border-radius: 50%;
+  color: #c41e3a;
+  font-size: 7px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.15;
+  background: rgba(255, 255, 255, 0.75);
+  pointer-events: none;
+}
+
+.cert-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 8px;
+  margin-bottom: 4px;
+  padding: 0 2px;
+}
+
+.cert-tbl {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  margin-bottom: 4px;
+  font-size: 8px;
+}
+
+.cert-tbl th,
+.cert-tbl td {
+  border: 1px solid #333;
+  padding: 3px 2px;
+  text-align: center;
+  vertical-align: middle;
+  word-break: break-all;
+}
+
+.cert-tbl th {
+  font-weight: 600;
+  background: #fafafa;
+}
+
+.cert-tbl-banner {
+  font-size: 9px;
+  font-weight: 700;
+  padding: 4px 2px;
+}
+
+.cert-tbl-ins td:first-child,
+.cert-tbl-ins td:nth-child(4) {
+  text-align: left;
+  padding-left: 3px;
+}
+
+.cert-tbl-detail {
+  font-size: 7px;
+}
+
+.cert-tbl-detail th,
+.cert-tbl-detail td {
+  padding: 2px 1px;
+}
+
+.cert-notes {
+  font-size: 6.5px;
+  line-height: 1.45;
+  color: #333;
+  margin: 4px 0 0;
+  text-align: left;
+}
+
+.cert-notes strong {
+  font-weight: 700;
+}
+
+.verify-form .form-group {
+  margin-bottom: 0.75rem;
+}
+
+.verify-form input[type="text"] {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  font-size: 0.95rem;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  outline: none;
+  background: #f0f0f0;
+  color: #333;
+}
+
+.verify-form input::placeholder {
+  color: #999;
+}
+
+.verify-form input:focus {
+  border-color: var(--orange);
+}
+
+.captcha-row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.captcha-row input {
+  flex: 1;
+}
+
+.captcha-img-btn {
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  background: #f0f0f0;
+  cursor: pointer;
+  flex-shrink: 0;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.captcha-img-btn:active {
+  opacity: 0.85;
+}
+
+#captchaImg {
+  display: block;
+  width: 120px;
+  height: 44px;
+  pointer-events: none;
+}
+
+.error-msg {
+  color: #c41e3a;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.btn-submit {
+  display: block;
+  width: 100%;
+  margin-top: 0.5rem;
+  padding: 0.85rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(180deg, #f08030 0%, var(--orange) 50%, var(--orange-dark) 100%);
+  border: none;
+  border-radius: 28px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(232, 107, 26, 0.35);
+}
+
+.btn-submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.btn-submit:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+/* 无障碍：高对比 */
+body.a11y-high-contrast {
+  background: #000;
+  color: #fff;
+}
+
+body.a11y-high-contrast .site-header h1 {
+  color: #ff0;
+}
+
+body.a11y-large-text {
+  font-size: 120%;
+}
+
+/* ========== PDF 查看页 ========== */
+.page-viewer {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #525659;
+  overflow: hidden;
+}
+
+.pdf-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--toolbar-bg);
+  color: #fff;
+  flex-shrink: 0;
+  z-index: 10;
+}
+
+.toolbar-btn {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-size: 1.1rem;
+  padding: 0.35rem;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.toolbar-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.toolbar-title {
+  flex: 1;
+  font-size: 0.95rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.toolbar-pages {
+  font-size: 0.85rem;
+  color: #ccc;
+  margin-right: 0.25rem;
+}
+
+.toolbar-download {
+  display: flex;
+  align-items: center;
+}
+
+.viewer-layout {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.pdf-sidebar {
+  width: 72px;
+  background: #3a3d40;
+  padding: 0.5rem 0.35rem;
+  flex-shrink: 0;
+  overflow-y: auto;
+}
+
+.pdf-sidebar .thumb {
+  text-align: center;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.pdf-sidebar .thumb canvas {
+  width: 100%;
+  border: 2px solid transparent;
+  background: #fff;
+  display: block;
+}
+
+.pdf-sidebar .thumb.active canvas {
+  border-color: #8ab4f8;
+}
+
+.pdf-sidebar .thumb span {
+  color: #aaa;
+  font-size: 0.75rem;
+}
+
+.pdf-main {
+  flex: 1;
+  min-width: 0;
+  background: #525659;
+}
+
+#pdfFrame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #525659;
+}
+
+/* 下载对话框 */
+.download-dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem 0;
+  max-width: 320px;
+  width: calc(100% - 2rem);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+}
+
+.download-dialog::backdrop {
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.download-dialog h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.download-row {
+  font-size: 0.95rem;
+  margin-bottom: 0.65rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.btn-edit-name {
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.download-actions {
+  display: flex;
+  border-top: 1px solid #eee;
+  margin: 1rem -1.5rem 0;
+}
+
+.download-actions button {
+  flex: 1;
+  padding: 0.85rem;
+  font-size: 1rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.btn-dialog-cancel {
+  color: #007aff;
+  border-right: 1px solid #eee;
+}
+
+.btn-dialog-confirm {
+  color: #007aff;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .site-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .container {
+    max-width: 480px;
+  }
+
+  .cert-preview {
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 480px) {
+  .pdf-sidebar {
+    width: 56px;
+  }
+}

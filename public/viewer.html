@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>report - 天津市社会保险证明</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="page-viewer">
+  <header class="pdf-toolbar">
+    <button type="button" class="toolbar-btn" id="btnMenu" aria-label="菜单">☰</button>
+    <span class="toolbar-title">report</span>
+    <span class="toolbar-pages" id="pageInfo">1 / 1</span>
+    <button type="button" class="toolbar-btn toolbar-download" id="btnDownload" aria-label="下载">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+        <path d="M12 16l-5-5h3V4h4v7h3l-5 5zm-7 2h14v2H5v-2z"/>
+      </svg>
+    </button>
+  </header>
+
+  <div class="viewer-layout">
+    <aside class="pdf-sidebar">
+      <div class="thumb active">
+        <canvas id="thumbCanvas" width="80" height="110"></canvas>
+        <span>1</span>
+      </div>
+    </aside>
+    <main class="pdf-main">
+      <iframe id="pdfFrame" title="社会保险证明 PDF"></iframe>
+    </main>
+  </div>
+
+  <dialog id="downloadDialog" class="download-dialog">
+    <h2>下载</h2>
+    <p class="download-row">
+      <span>名称：</span>
+      <span id="fileName">report.pdf</span>
+      <button type="button" class="btn-edit-name" id="btnEditName" aria-label="编辑文件名">✎</button>
+    </p>
+    <p class="download-row"><span>大小：</span><span id="fileSize">未知</span></p>
+    <div class="download-actions">
+      <button type="button" class="btn-dialog-cancel" id="btnCancelDownload">取消</button>
+      <button type="button" class="btn-dialog-confirm" id="btnConfirmDownload">立即下载</button>
+    </div>
+  </dialog>
+
+  <script src="/js/viewer.js"></script>
+</body>
+</html>
